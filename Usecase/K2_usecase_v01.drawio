@@ -1,0 +1,115 @@
+<mxfile host="65bd71144e">
+    <diagram id="QHdrfbuxYqlbeUeefvSg" name="Page-1">
+        <mxGraphModel dx="814" dy="582" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#111111;" value="USE CASE DIAGRAM: SISTEM KASIR RESTORAN (POS)" vertex="1">
+                    <mxGeometry height="40" width="600" x="250" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="sys_box" parent="1" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2C3E50;strokeWidth=2;verticalAlign=top;spacingTop=12;fontSize=15;fontStyle=1;fontColor=#111111;" value="System: Restaurant Cashier POS System" vertex="1">
+                    <mxGeometry height="575" width="720" x="190" y="75" as="geometry"/>
+                </mxCell>
+                <mxCell id="kasir" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#2C3E50;strokeWidth=2;fillColor=#ffffff;fontSize=12;fontStyle=1;" value="Kasir&#xa;(Cashier)" vertex="1">
+                    <mxGeometry height="80" width="45" x="65" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="pelayan" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#2C3E50;strokeWidth=2;fillColor=#ffffff;fontSize=12;fontStyle=1;" value="Pelayan&#xa;(Waiter)" vertex="1">
+                    <mxGeometry height="80" width="45" x="65" y="425" as="geometry"/>
+                </mxCell>
+                <mxCell id="koki" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#2C3E50;strokeWidth=2;fillColor=#ffffff;fontSize=12;fontStyle=1;" value="Koki&#xa;(Kitchen Chef)" vertex="1">
+                    <mxGeometry height="80" width="45" x="990" y="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="manajer" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#2C3E50;strokeWidth=2;fillColor=#ffffff;fontSize=12;fontStyle=1;" value="Manajer /&#xa;Admin" vertex="1">
+                    <mxGeometry height="80" width="45" x="990" y="425" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_login" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6F0F5;strokeColor=#2C3E50;strokeWidth=2;fontSize=12;" value="Login&amp;nbsp;" vertex="1">
+                    <mxGeometry height="55" width="170" x="465" y="125" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_pesan" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6F0F5;strokeColor=#2C3E50;strokeWidth=2;fontSize=12;" value="Kelola Pesanan&#xa;(Manage Orders)" vertex="1">
+                    <mxGeometry height="65" width="165" x="225" y="235" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_cek" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6F0F5;strokeColor=#2C3E50;strokeWidth=2;fontSize=12;" value="Cek Ketersediaan&#xa;Menu" vertex="1">
+                    <mxGeometry height="65" width="165" x="467" y="235" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_dapur" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6F0F5;strokeColor=#2C3E50;strokeWidth=2;fontSize=12;" value="Update Status&#xa;Pesanan (Dapur)" vertex="1">
+                    <mxGeometry height="65" width="165" x="705" y="235" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_bayar" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6F0F5;strokeColor=#2C3E50;strokeWidth=2;fontSize=12;" value="Proses Pembayaran&#xa;(Process Payment)" vertex="1">
+                    <mxGeometry height="65" width="165" x="225" y="430" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_struk" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6F0F5;strokeColor=#2C3E50;strokeWidth=2;fontSize=12;" value="Cetak Struk&#xa;Pembayaran" vertex="1">
+                    <mxGeometry height="60" width="165" x="467" y="345" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_pajak" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6F0F5;strokeColor=#2C3E50;strokeWidth=2;fontSize=12;" value="Hitung Diskon /&#xa;Pajak" vertex="1">
+                    <mxGeometry height="60" width="165" x="467" y="432" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_metode" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6F0F5;strokeColor=#2C3E50;strokeWidth=2;fontSize=12;" value="Pilih Metode Bayar&#xa;(Tunai / QRIS)" vertex="1">
+                    <mxGeometry height="60" width="165" x="467" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_menu" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6F0F5;strokeColor=#2C3E50;strokeWidth=2;fontSize=12;" value="Kelola Data Menu&#xa;(CRUD Menu)" vertex="1">
+                    <mxGeometry height="60" width="165" x="705" y="345" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_staff" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6F0F5;strokeColor=#2C3E50;strokeWidth=2;fontSize=12;" value="Kelola Data&#xa;Pengguna / Staff" vertex="1">
+                    <mxGeometry height="60" width="165" x="705" y="432" as="geometry"/>
+                </mxCell>
+                <mxCell id="uc_laporan" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E6F0F5;strokeColor=#2C3E50;strokeWidth=2;fontSize=12;" value="Lihat Laporan&#xa;Penjualan" vertex="1">
+                    <mxGeometry height="60" width="165" x="705" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_k1" edge="1" parent="1" source="kasir" style="endArrow=open;endFill=0;html=1;strokeColor=#2C3E50;strokeWidth=1.5;" target="uc_login">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_k2" edge="1" parent="1" source="kasir" style="endArrow=open;endFill=0;html=1;strokeColor=#2C3E50;strokeWidth=1.5;" target="uc_pesan">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_k3" edge="1" parent="1" source="kasir" style="endArrow=open;endFill=0;html=1;strokeColor=#2C3E50;strokeWidth=1.5;" target="uc_bayar">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_p1" edge="1" parent="1" source="pelayan" style="endArrow=open;endFill=0;html=1;strokeColor=#2C3E50;strokeWidth=1.5;" target="uc_login">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_p2" edge="1" parent="1" source="pelayan" style="endArrow=open;endFill=0;html=1;strokeColor=#2C3E50;strokeWidth=1.5;" target="uc_pesan">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_ko1" edge="1" parent="1" source="koki" style="endArrow=open;endFill=0;html=1;strokeColor=#2C3E50;strokeWidth=1.5;" target="uc_login">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_ko2" edge="1" parent="1" source="koki" style="endArrow=open;endFill=0;html=1;strokeColor=#2C3E50;strokeWidth=1.5;" target="uc_dapur">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_m1" edge="1" parent="1" source="manajer" style="endArrow=open;endFill=0;html=1;strokeColor=#2C3E50;strokeWidth=1.5;" target="uc_login">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_m2" edge="1" parent="1" source="manajer" style="endArrow=open;endFill=0;html=1;strokeColor=#2C3E50;strokeWidth=1.5;" target="uc_menu">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_m3" edge="1" parent="1" source="manajer" style="endArrow=open;endFill=0;html=1;strokeColor=#2C3E50;strokeWidth=1.5;" target="uc_staff">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_m4" edge="1" parent="1" source="manajer" style="endArrow=open;endFill=0;html=1;strokeColor=#2C3E50;strokeWidth=1.5;" target="uc_laporan">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="inc1" edge="1" parent="1" source="uc_login" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#2C3E50;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;" target="uc_pesan" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="inc2" edge="1" parent="1" source="uc_login" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#2C3E50;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;" target="uc_dapur" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="inc3" edge="1" parent="1" source="uc_pesan" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#2C3E50;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;" target="uc_cek" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="inc4" edge="1" parent="1" source="uc_pesan" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#2C3E50;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;" target="uc_bayar" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ext1" edge="1" parent="1" source="uc_bayar" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#2C3E50;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;" target="uc_struk" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ext2" edge="1" parent="1" source="uc_bayar" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#2C3E50;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;" target="uc_pajak" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ext3" edge="1" parent="1" source="uc_bayar" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#2C3E50;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;" target="uc_metode" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
