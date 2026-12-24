@@ -10,6 +10,7 @@ Pesanan yang telah tercatat akan masuk ke tampilan Koki di bagian dapur. Koki me
 
 Setelah pesanan selesai atau saat pelanggan hendak menyelesaikan transaksi, Kasir memproses tagihan melalui fitur `Proses Pembayaran`. Dalam proses pembayaran ini terdapat tiga fungsi perluasan atau opsional sesuai kondisi transaksi, yaitu `Pilih Metode Bayar (Tunai / QRIS)`, `Hitung Diskon / Pajak`, dan `Cetak Struk Pembayaran`. 
 
+<<<<<<< HEAD
 Sementara itu, pada sisi manajerial (*back office*), Manajer/Admin memiliki kewenangan khusus untuk mengelola data menu (`Kelola Data Menu`), mengatur data akun pegawai (`Kelola Data Pengguna / Staff`), serta memantau rekapitulasi transaksi melalui fitur `Lihat Laporan Penjualan`.
 
 
@@ -28,3 +29,6 @@ Sementara itu, pada sisi manajerial (*back office*), Manajer/Admin memiliki kewe
 | POS-R10 | Manajer | Kelola data menu (tambah, ubah, hapus, dan update stok) |
 | POS-R11 | Manajer | Kelola data akun pegawai |
 | POS-R12 | Manajer | Lihat dan cetak laporan penjualan harian/bulanan |
+=======
+Sementara itu, pada sisi manajerial (*back office*), Manajer/Admin memiliki kewenangan khusus untuk mengelola data menu (`Kelola Data Menu`), mengatur data akun pegawai (`Kelola Data Pengguna / Staff`), serta memantau rekapitulasi transaksi melalui fitur `Lihat Laporan Penjualan`.
+>>>>>>> 70cafc1dec311174ebef6a967611c7eadb18fa55
