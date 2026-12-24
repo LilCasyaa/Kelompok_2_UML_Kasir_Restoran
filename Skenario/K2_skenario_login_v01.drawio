@@ -1,0 +1,58 @@
+<mxfile host="65bd71144e">
+    <diagram id="2cfbGSNFGaXSSREKwBfX" name="Page-1">
+        <mxGraphModel dx="1500" dy="1169" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;fontColor=#111111;" value="TABEL SKENARIO AKTOR: SISTEM KASIR RESTORAN (POS)" vertex="1">
+                    <mxGeometry height="40" width="840" x="80" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="h1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2C3E50;strokeColor=#2C3E50;fontColor=#ffffff;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;" value="Aktor" vertex="1">
+                    <mxGeometry height="45" width="180" x="80" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="h2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2C3E50;strokeColor=#2C3E50;fontColor=#ffffff;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;" value="Kedudukan" vertex="1">
+                    <mxGeometry height="45" width="220" x="260" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="h3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2C3E50;strokeColor=#2C3E50;fontColor=#ffffff;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;" value="Tujuan terhadap sistem" vertex="1">
+                    <mxGeometry height="45" width="440" x="480" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="r1c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6F0F5;strokeColor=#2C3E50;fontColor=#111111;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" value="Kasir (Cashier)" vertex="1">
+                    <mxGeometry height="75" width="180" x="80" y="135" as="geometry"/>
+                </mxCell>
+                <mxCell id="r1c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2C3E50;fontColor=#111111;fontSize=12;align=center;verticalAlign=middle;" value="Pengguna operasional depan" vertex="1">
+                    <mxGeometry height="75" width="220" x="260" y="135" as="geometry"/>
+                </mxCell>
+                <mxCell id="r1c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2C3E50;fontColor=#111111;fontSize=12;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;" value="Melakukan login, mengelola pesanan pelanggan (termasuk cek ketersediaan menu), serta memproses pembayaran (memilih metode bayar, menghitung diskon/pajak, dan mencetak struk)." vertex="1">
+                    <mxGeometry height="75" width="440" x="480" y="135" as="geometry"/>
+                </mxCell>
+                <mxCell id="r2c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6F0F5;strokeColor=#2C3E50;fontColor=#111111;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" value="Pelayan (Waiter)" vertex="1">
+                    <mxGeometry height="65" width="180" x="80" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="r2c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#2C3E50;fontColor=#111111;fontSize=12;align=center;verticalAlign=middle;" value="Pengguna operasional depan" vertex="1">
+                    <mxGeometry height="65" width="220" x="260" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="r2c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#2C3E50;fontColor=#111111;fontSize=12;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;" value="Melakukan login serta mencatat dan mengelola pesanan pelanggan dari meja (termasuk cek ketersediaan menu)." vertex="1">
+                    <mxGeometry height="65" width="440" x="480" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="r3c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6F0F5;strokeColor=#2C3E50;fontColor=#111111;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" value="Koki (Kitchen Chef)" vertex="1">
+                    <mxGeometry height="65" width="180" x="80" y="275" as="geometry"/>
+                </mxCell>
+                <mxCell id="r3c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2C3E50;fontColor=#111111;fontSize=12;align=center;verticalAlign=middle;" value="Pengguna operasional dapur" vertex="1">
+                    <mxGeometry height="65" width="220" x="260" y="275" as="geometry"/>
+                </mxCell>
+                <mxCell id="r3c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2C3E50;fontColor=#111111;fontSize=12;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;" value="Melakukan login, melihat daftar pesanan masuk, dan memperbarui status pengerjaan pesanan di dapur." vertex="1">
+                    <mxGeometry height="65" width="440" x="480" y="275" as="geometry"/>
+                </mxCell>
+                <mxCell id="r4c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6F0F5;strokeColor=#2C3E50;fontColor=#111111;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" value="Manajer / Admin" vertex="1">
+                    <mxGeometry height="65" width="180" x="80" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="r4c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#2C3E50;fontColor=#111111;fontSize=12;align=center;verticalAlign=middle;" value="Pengguna manajerial (back office)" vertex="1">
+                    <mxGeometry height="65" width="220" x="260" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="r4c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f9f9f9;strokeColor=#2C3E50;fontColor=#111111;fontSize=12;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;" value="Melakukan login, mengelola data menu (CRUD), mengelola data pengguna/staf, dan melihat laporan penjualan." vertex="1">
+                    <mxGeometry height="65" width="440" x="480" y="340" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
