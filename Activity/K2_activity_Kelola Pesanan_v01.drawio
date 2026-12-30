@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="spM_6TbhUzaeJd2EacIE">
+    <mxGraphModel dx="1401" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-1" parent="1" style="swimlane;whiteSpace=wrap;fontStyle=1" value="Kasir / Pelayan (Waiter)" vertex="1">
+          <mxGeometry height="480" width="280" x="50" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-2" edge="1" parent="nwOIkjJXYo4FZ2htEkfz-1" source="nwOIkjJXYo4FZ2htEkfz-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nwOIkjJXYo4FZ2htEkfz-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-3" parent="nwOIkjJXYo4FZ2htEkfz-1" style="ellipse;fillColor=strokeColor;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="125" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-4" parent="nwOIkjJXYo4FZ2htEkfz-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Memilih nomor meja, item menu, dan jumlah pesanan&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="120" x="80" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-65" parent="nwOIkjJXYo4FZ2htEkfz-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Menekan tombol Buat Pesanan&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="120" x="80" y="254" as="geometry" />
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-7" parent="1" style="swimlane;whiteSpace=wrap" value="Sistem" vertex="1">
+          <mxGeometry height="480" width="290" x="330" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-73" edge="1" parent="nwOIkjJXYo4FZ2htEkfz-7" source="nwOIkjJXYo4FZ2htEkfz-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nwOIkjJXYo4FZ2htEkfz-66">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="212.5" y="197" />
+            </Array>
+            <mxPoint x="210" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-63" parent="nwOIkjJXYo4FZ2htEkfz-7" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontFamily=Times New Roman;" value="Stok menu tersedia?" vertex="1">
+          <mxGeometry height="80" width="80" x="105" y="157" as="geometry" />
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-64" parent="nwOIkjJXYo4FZ2htEkfz-7" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Menambahkan item&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="120" x="10" y="254" as="geometry" />
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-75" edge="1" parent="nwOIkjJXYo4FZ2htEkfz-7" source="nwOIkjJXYo4FZ2htEkfz-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nwOIkjJXYo4FZ2htEkfz-57">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-66" parent="nwOIkjJXYo4FZ2htEkfz-7" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Menampilkan pesan &quot;Stok menu tidak mencukupi&quot; dan meminta memilih menu lain&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="62.5" width="135" x="145" y="254" as="geometry" />
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-74" edge="1" parent="nwOIkjJXYo4FZ2htEkfz-7" source="nwOIkjJXYo4FZ2htEkfz-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nwOIkjJXYo4FZ2htEkfz-57">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-67" parent="nwOIkjJXYo4FZ2htEkfz-7" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Menyimpan pesanan dengan status &quot;Pending&quot; dan mengirim notifikasi ke layar Koki&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="62.5" width="135" x="16" y="339" as="geometry" />
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-69" edge="1" parent="nwOIkjJXYo4FZ2htEkfz-7" source="nwOIkjJXYo4FZ2htEkfz-63" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nwOIkjJXYo4FZ2htEkfz-64" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="70" y="197" />
+            </Array>
+            <mxPoint x="-115" y="420" as="sourcePoint" />
+            <mxPoint x="-65" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-57" parent="nwOIkjJXYo4FZ2htEkfz-7" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="130" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-18" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;fontColor=#000000;" value="Activity 3: POS-UC03 Kelola Pesanan" vertex="1">
+          <mxGeometry height="30" width="570" x="50" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-62" edge="1" parent="1" source="nwOIkjJXYo4FZ2htEkfz-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nwOIkjJXYo4FZ2htEkfz-63" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="475" y="445" />
+            </Array>
+            <mxPoint x="200" y="480" as="sourcePoint" />
+            <mxPoint x="415" y="444.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-70" edge="1" parent="1" source="nwOIkjJXYo4FZ2htEkfz-64" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="nwOIkjJXYo4FZ2htEkfz-65" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="215" y="730" as="sourcePoint" />
+            <mxPoint x="265" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nwOIkjJXYo4FZ2htEkfz-71" edge="1" parent="1" source="nwOIkjJXYo4FZ2htEkfz-65" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="nwOIkjJXYo4FZ2htEkfz-67" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="190" y="680" />
+            </Array>
+            <mxPoint x="210" y="800" as="sourcePoint" />
+            <mxPoint x="260" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

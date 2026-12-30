@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="q3VNkf8IUPViqjLqicX_">
+    <mxGraphModel dx="2228" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nga9hMlR5EH3_31d1d04-1" parent="1" style="swimlane;whiteSpace=wrap;fontStyle=1" value="Manajer / Admin" vertex="1">
+          <mxGeometry height="480" width="280" x="-70" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-2" edge="1" parent="nga9hMlR5EH3_31d1d04-1" source="nga9hMlR5EH3_31d1d04-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nga9hMlR5EH3_31d1d04-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-3" parent="nga9hMlR5EH3_31d1d04-1" style="ellipse;fillColor=strokeColor;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="125" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-4" parent="nga9hMlR5EH3_31d1d04-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Membuka fungsi Lihat Laporan Penjualan&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="120" x="80" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-7" parent="nga9hMlR5EH3_31d1d04-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Memilih periode laporan lalu menekan Tampilkan&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="120" x="80" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-63" edge="1" parent="nga9hMlR5EH3_31d1d04-1" source="nga9hMlR5EH3_31d1d04-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nga9hMlR5EH3_31d1d04-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="135" y="350" as="sourcePoint" />
+            <mxPoint x="185" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-6" parent="1" style="swimlane;whiteSpace=wrap" value="Sistem" vertex="1">
+          <mxGeometry height="480" width="290" x="210" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-58" parent="nga9hMlR5EH3_31d1d04-6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Mengambil data transaksi dan menampilkan tabel laporan penjualan&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="135" x="146" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-60" parent="nga9hMlR5EH3_31d1d04-6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Menampilkan pesan data penjualan belum tersedia&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="120" x="10" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-61" parent="nga9hMlR5EH3_31d1d04-6" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontFamily=Times New Roman;" value="Data tersedia?" vertex="1">
+          <mxGeometry height="80" width="80" x="105" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-65" edge="1" parent="nga9hMlR5EH3_31d1d04-6" source="nga9hMlR5EH3_31d1d04-61" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nga9hMlR5EH3_31d1d04-60" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="70" y="290" />
+            </Array>
+            <mxPoint x="50" y="310" as="sourcePoint" />
+            <mxPoint x="100" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-68" connectable="0" parent="nga9hMlR5EH3_31d1d04-65" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font face=&quot;Times New Roman&quot;&gt;[Tidak]&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2632" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-66" edge="1" parent="nga9hMlR5EH3_31d1d04-6" source="nga9hMlR5EH3_31d1d04-61" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nga9hMlR5EH3_31d1d04-58" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="213.5" y="290" />
+            </Array>
+            <mxPoint x="50" y="310" as="sourcePoint" />
+            <mxPoint x="100" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-67" connectable="0" parent="nga9hMlR5EH3_31d1d04-66" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font face=&quot;Times New Roman&quot;&gt;[Ya]&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.194" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-53" parent="nga9hMlR5EH3_31d1d04-6" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="123" y="431" as="geometry" />
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-69" edge="1" parent="nga9hMlR5EH3_31d1d04-6" source="nga9hMlR5EH3_31d1d04-60" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="nga9hMlR5EH3_31d1d04-53" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="70" y="446" />
+            </Array>
+            <mxPoint x="50" y="540" as="sourcePoint" />
+            <mxPoint x="100" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-70" edge="1" parent="nga9hMlR5EH3_31d1d04-6" source="nga9hMlR5EH3_31d1d04-58" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="nga9hMlR5EH3_31d1d04-53" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="213.5" y="446" />
+            </Array>
+            <mxPoint x="50" y="540" as="sourcePoint" />
+            <mxPoint x="100" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-16" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;fontColor=#000000;" value="Activiy 6: POS-UC06 Lihat Laporan Penjualan" vertex="1">
+          <mxGeometry height="30" width="570" x="-70" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="nga9hMlR5EH3_31d1d04-64" edge="1" parent="1" source="nga9hMlR5EH3_31d1d04-7" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nga9hMlR5EH3_31d1d04-61" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="355" y="665" />
+            </Array>
+            <mxPoint x="65" y="790" as="sourcePoint" />
+            <mxPoint x="115" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

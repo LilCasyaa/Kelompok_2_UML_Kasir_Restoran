@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="CpFC0PjBturslNgpx5L-">
+    <mxGraphModel dx="1401" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-1" parent="1" style="swimlane;whiteSpace=wrap;fontStyle=1" value="Kasir (Cashier)" vertex="1">
+          <mxGeometry height="487.5" width="280" x="290" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-2" edge="1" parent="FNDr_CZ45njQcE3lNPMj-1" source="FNDr_CZ45njQcE3lNPMj-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="FNDr_CZ45njQcE3lNPMj-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-3" parent="FNDr_CZ45njQcE3lNPMj-1" style="ellipse;fillColor=strokeColor;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="125" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-4" parent="FNDr_CZ45njQcE3lNPMj-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Memilih nomor meja atau ID pesanan yang akan dibayar&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="120" x="80" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-65" parent="FNDr_CZ45njQcE3lNPMj-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Memilih metode bayar (Tunai/QRIS), input nominal, dan klik Konfirmasi&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="145" x="67.5" y="199" as="geometry" />
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-6" parent="1" style="swimlane;whiteSpace=wrap" value="Sistem" vertex="1">
+          <mxGeometry height="487.5" width="300" x="570" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-64" parent="FNDr_CZ45njQcE3lNPMj-6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Menampilkan rincian item, subtotal, diskon/pajak (PB1 10%), dan total tagihan&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="55" width="145" x="77.5" y="107.5" as="geometry" />
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-7" parent="FNDr_CZ45njQcE3lNPMj-6" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontFamily=Times New Roman;" value="Transaksi berhasil?" vertex="1">
+          <mxGeometry height="80" width="80" x="110" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-67" parent="FNDr_CZ45njQcE3lNPMj-6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Menyimpan transaksi, mengubah status meja ke &quot;Kosong&quot;, dan mencetak struk&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="67.5" width="135" x="10" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-68" parent="FNDr_CZ45njQcE3lNPMj-6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontFamily=Times New Roman;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Times New Roman&quot;&gt;Menampilkan peringatan &quot;Nominal kurang&quot; atau membatalkan QRIS agar input ulang&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="67.5" width="135" x="155" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-55" parent="FNDr_CZ45njQcE3lNPMj-6" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="135" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-72" edge="1" parent="FNDr_CZ45njQcE3lNPMj-6" source="FNDr_CZ45njQcE3lNPMj-7" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="FNDr_CZ45njQcE3lNPMj-67" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="77.5" y="288" />
+            </Array>
+            <mxPoint x="400" y="315" as="sourcePoint" />
+            <mxPoint x="350" y="355" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-74" connectable="0" parent="FNDr_CZ45njQcE3lNPMj-72" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font face=&quot;Times New Roman&quot;&gt;[Ya]&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2402" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-76" edge="1" parent="FNDr_CZ45njQcE3lNPMj-6" source="FNDr_CZ45njQcE3lNPMj-68" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="FNDr_CZ45njQcE3lNPMj-55" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="222.5" y="455" />
+            </Array>
+            <mxPoint x="380" y="400" as="sourcePoint" />
+            <mxPoint x="330" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-71" edge="1" parent="FNDr_CZ45njQcE3lNPMj-6" source="FNDr_CZ45njQcE3lNPMj-67" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FNDr_CZ45njQcE3lNPMj-55" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="77.5" y="455" />
+            </Array>
+            <mxPoint x="102.5" y="435" as="sourcePoint" />
+            <mxPoint x="52.5" y="475" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-19" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;fontColor=#000000;" value="Activity 5: POS-UC05 Proses Pembayaran" vertex="1">
+          <mxGeometry height="30" width="570" x="290" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-66" edge="1" parent="1" source="FNDr_CZ45njQcE3lNPMj-65" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="FNDr_CZ45njQcE3lNPMj-7" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0145" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="464" />
+            </Array>
+            <mxPoint x="600" y="569" as="sourcePoint" />
+            <mxPoint x="650" y="519" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-69" edge="1" parent="1" source="FNDr_CZ45njQcE3lNPMj-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="FNDr_CZ45njQcE3lNPMj-64" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="430" y="490" as="sourcePoint" />
+            <mxPoint x="480" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-70" edge="1" parent="1" source="FNDr_CZ45njQcE3lNPMj-64" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="FNDr_CZ45njQcE3lNPMj-65" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="420" />
+              <mxPoint x="430" y="420" />
+            </Array>
+            <mxPoint x="500" y="385" as="sourcePoint" />
+            <mxPoint x="658" y="385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-73" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="FNDr_CZ45njQcE3lNPMj-68" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="792.5" y="530" />
+            </Array>
+            <mxPoint x="760" y="530" as="sourcePoint" />
+            <mxPoint x="920" y="595" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FNDr_CZ45njQcE3lNPMj-75" connectable="0" parent="FNDr_CZ45njQcE3lNPMj-73" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font face=&quot;Times New Roman&quot;&gt;[Tidak]&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2503" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
